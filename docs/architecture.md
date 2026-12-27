@@ -1,5 +1,7 @@
 # Architecture — Claude Scheduler
 
+> **Note:** this is the original design. `apps/web` was not built; the API, the worker and the shared package were.
+
 ## Overview
 
 Claude Scheduler is a monorepo structured as two applications sharing a common TypeScript package. It follows a straightforward layered architecture: a Next.js frontend for user interaction, a Fastify REST API for business logic, and a BullMQ worker layer for asynchronous job execution.

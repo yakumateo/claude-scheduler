@@ -4,8 +4,8 @@ const client = new Anthropic({
   apiKey: process.env.ANTHROPIC_API_KEY,
 })
 
-const MODEL = process.env.ANTHROPIC_MODEL ?? 'claude-sonnet-4-20250514'
-const MAX_TOKENS = parseInt(process.env.ANTHROPIC_MAX_TOKENS ?? '2048', 10)
+const MODEL = process.env.ANTHROPIC_MODEL ?? 'claude-haiku-5-5'
+const MAX_TOKENS = parseInt(process.env.ANTHROPIC_MAX_TOKENS ?? '4096', 10)
 
 export interface ClaudeResponse {
   text: string
